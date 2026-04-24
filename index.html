@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bitcoin Tools</title>
+</head>
+<body>
+  <h1>Bitcoin Tools</h1>
+  <p>Simple tools to help you understand Bitcoin, sats, and your stack.</p>
+
+  <h2>Sats to Bitcoin Converter</h2>
+  <input id="sats" type="number" placeholder="Enter sats">
+  <button onclick="convert()">Convert</button>
+  <p id="result"></p>
+
+  <script>
+    function convert() {
+      const sats = document.getElementById("sats").value;
+      const btc = sats / 100000000;
+      document.getElementById("result").innerText = sats + " sats = " + btc + " BTC";
+    }
+  </script>
+</body>
+</html>
